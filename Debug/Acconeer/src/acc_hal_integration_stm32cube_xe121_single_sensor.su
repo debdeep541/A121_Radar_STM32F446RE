@@ -1,0 +1,10 @@
+../Acconeer/src/acc_hal_integration_stm32cube_xe121_single_sensor.c:35:20:disable_interrupts	4	static,ignoring_inline_asm
+../Acconeer/src/acc_hal_integration_stm32cube_xe121_single_sensor.c:40:20:enable_interrupts	4	static,ignoring_inline_asm
+../Acconeer/src/acc_hal_integration_stm32cube_xe121_single_sensor.c:61:13:acc_hal_integration_sensor_transfer	40	static
+../Acconeer/src/acc_hal_integration_stm32cube_xe121_single_sensor.c:108:6:acc_hal_integration_sensor_supply_on	16	static
+../Acconeer/src/acc_hal_integration_stm32cube_xe121_single_sensor.c:118:6:acc_hal_integration_sensor_supply_off	16	static
+../Acconeer/src/acc_hal_integration_stm32cube_xe121_single_sensor.c:128:6:acc_hal_integration_sensor_enable	16	static
+../Acconeer/src/acc_hal_integration_stm32cube_xe121_single_sensor.c:141:6:acc_hal_integration_sensor_disable	16	static
+../Acconeer/src/acc_hal_integration_stm32cube_xe121_single_sensor.c:155:6:acc_hal_integration_wait_for_sensor_interrupt	32	static,ignoring_inline_asm
+../Acconeer/src/acc_hal_integration_stm32cube_xe121_single_sensor.c:187:10:acc_hal_integration_sensor_count	4	static
+../Acconeer/src/acc_hal_integration_stm32cube_xe121_single_sensor.c:192:23:acc_hal_rss_integration_get_implementation	4	static
